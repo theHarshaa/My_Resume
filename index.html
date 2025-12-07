@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Mani Singh - Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+                background: white !important;
+            }
+            .no-print {display: none !important;}
+            .page-break {page-break-before: always;}
+            #resume-content {
+                padding: 0.4in !important;
+                margin: 0 !important;
+                width: 8.5in !important;
+            }
+        }
+        
+        body {
+            font-family: 'Calibri', 'Arial', sans-serif;
+            background: #f5f5f5;
+            letter-spacing: -0.01em;
+        }
+        
+        #resume-content {
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            line-height: 1.3;
+        }
+        
+        .section-title {
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 2px;
+            margin-bottom: 6px;
+        }
+        
+        .subsection-title {
+            color: #1e40af;
+            margin-top: 6px;
+        }
+        
+        ul {
+            margin-top: 2px;
+            margin-bottom: 2px;
+        }
+        
+        li {
+            margin-bottom: 1px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 py-6">
+    <button onclick="downloadPDF()" class="no-print fixed top-6 right-6 bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg shadow-xl z-50 font-semibold transition-all duration-200 hover:scale-105">
+        📄 Download PDF
+    </button>
+    
+    <div id="resume-content" class="max-w-[8.5in] mx-auto bg-white p-8">
+        <!-- Header -->
+        <div class="text-center mb-4 pb-2 border-b-2 border-gray-300">
+            <h1 class="text-2xl font-bold text-gray-900 mb-1.5 tracking-tight">HARSH MANI SINGH</h1>
+            <div class="text-xs text-gray-700 space-y-0.5">
+                <p>harshmanis025@gmail.com | <a href="https://linkedin.com/in/harshaa11th/" target="_blank" class="text-blue-600 hover:underline"><i class="fab fa-linkedin"></i> Linkedin</a> | +91-7651979477</p>
+                <p>Noida, Delhi NCR | <a href="https://github.com/theHarshaa" target="_blank" class="text-blue-600 hover:underline"><i class="fab fa-github"></i> Github</a></p>
+            </div>
+        </div>
+
+        <!-- Technical Competencies -->
+        <div class="mb-4">
+            <h2 class="text-base font-bold text-gray-900 section-title">TECHNICAL COMPETENCIES</h2>
+            <div class="grid grid-cols-1 gap-0.5 text-xs">
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">Languages:</span>
+                    <span class="text-gray-700">HTML5, CSS3, JavaScript (ES6+), TypeScript, SQL</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">Frontend:</span>
+                    <span class="text-gray-700">React.js, Redux Toolkit, Redux Saga, Hooks, Context API, ASP.NET, Bootstrap, Tailwind CSS</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">Backend:</span>
+                    <span class="text-gray-700">Node.js, Express.js, ASP.NET Framework, REST API</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">Testing:</span>
+                    <span class="text-gray-700">Jest, Unit Testing, ESLint, Prettier</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">UI Libraries:</span>
+                    <span class="text-gray-700">Chart.js, Ant Design, Material UI, Responsive Design, Figma, Canva</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">Tools:</span>
+                    <span class="text-gray-700">Git, GitHub, NPM, Axios, Postman, VS Code, FFmpeg, Webpack</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">Database:</span>
+                    <span class="text-gray-700">SQL, MongoDB</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">AI Tools:</span>
+                    <span class="text-gray-700">ChatGPT, GitHub Copilot, Prompt Engineering</span>
+                </div>
+                <div class="flex">
+                    <span class="font-semibold w-36 text-gray-800">Methodologies:</span>
+                    <span class="text-gray-700">Agile, Waterfall, BDD, TDD, Jira</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="mb-4">
+            <h2 class="text-base font-bold text-gray-900 section-title">PROFESSIONAL EXPERIENCE</h2>
+            
+            <div class="mb-3">
+                <div class="flex justify-between items-start mb-1">
+                    <div>
+                        <h3 class="text-sm font-bold text-gray-900">Software Developer</h3>
+                        <p class="text-xs text-gray-700 italic">CORE R&D Team, Megamind Technosoft</p>
+                    </div>
+                    <span class="text-xs font-semibold text-gray-600 whitespace-nowrap">Jan 2024 – Present</span>
+                </div>
+                
+                <p class="font-bold text-xs subsection-title mb-0.5">ERP Development:</p>
+                <ul class="list-disc list-outside ml-4 space-y-0 text-xs text-gray-700 leading-tight">
+                    <li>Built 8+ enterprise modules using React.js, Redux Toolkit, ASP.NET, Node.js for scalable workflow automation</li>
+                    <li>Developed Lead Master with optimized tracking, achieving 35% faster response times and improved conversions</li>
+                    <li>Redesigned Quotation & PI system with template generation, reducing processing time by 40%</li>
+                    <li>Enhanced Item Master with validation and sync, decreasing data errors by 25%</li>
+                    <li>Implemented Licenses Module with ASP.NET backend for compliance management</li>
+                    <li>Built Customer Master consolidation, boosting efficiency by 30% through centralized architecture</li>
+                    <li>Refactored 20+ reusable components with TypeScript and Tailwind CSS, improving maintainability by 50%</li>
+                    <li>Upgraded ERP Dashboards with Chart.js analytics, accelerating decisions by 45%</li>
+                    <li>Resolved 80+ bugs through testing, reducing post-release issues by 20%</li>
+                    <li>Maintained 95%+ code consistency using ESLint and Prettier</li>
+                </ul>
+                
+                <p class="font-bold text-xs subsection-title mb-0.5">HRMS Development:</p>
+                <ul class="list-disc list-outside ml-4 space-y-0 text-xs text-gray-700 leading-tight">
+                    <li>Built HRMS components using React.js, Redux Saga, ASP.NET, Node.js, SQL for streamlined operations</li>
+                    <li>Developed Payroll Module with automated tax calculations, improving accuracy by 30% and reducing time by 50%</li>
+                    <li>Created ESS Dashboard for 500+ employees to access payslips and records, reducing HR workload by 40%</li>
+                    <li>Implemented Training Module with enrollment, tracking, and certification management</li>
+                    <li>Designed OnBoarding/OffBoarding modules with workflows, reducing processing time by 50%</li>
+                    <li>Built Email Reminder System using Node.js for automated notifications</li>
+                    <li>Developed Dynamic Report Generation with PDF/Excel exports and scheduled delivery</li>
+                    <li>Enhanced Time Office Module with biometric integration, reducing discrepancies by 35%</li>
+                    <li>Upgraded Dashboards with KPI tracking and Chart.js visualizations</li>
+                    <li>Participated in Agile ceremonies, contributing to 20% improvement in team velocity</li>
+                </ul>
+                
+                <p class="font-bold text-xs subsection-title mb-0.5">CCTV Streaming:</p>
+                <ul class="list-disc list-outside ml-4 space-y-0 text-xs text-gray-700 leading-tight">
+                    <li>Developed CCTV platform using React.js, Node.js, Express.js with multi-camera support</li>
+                    <li>Implemented lazy loading and optimization, achieving 40% smoother playback</li>
+                    <li>Integrated FFmpeg for RTSP streaming with adaptive bitrate, reducing latency by 30%</li>
+                    <li>Designed SQL database for efficient metadata storage and instant retrieval</li>
+                    <li>Engineered auto-archival system, optimizing storage by 60%</li>
+                    <li>Built UI with Chart.js for analytics, health monitoring, and alerts</li>
+                    <li>Optimized performance using DevTools and code splitting, improving responsiveness by 35%</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="mb-4">
+            <h2 class="text-base font-bold text-gray-900 section-title">EDUCATION</h2>
+            <div class="space-y-1.5">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-bold text-xs text-gray-900">Master of Computer Applications (MCA)</h3>
+                        <p class="text-xs text-gray-700">Bundelkhand University, Jhansi, UP</p>
+                    </div>
+                    <span class="text-xs font-semibold text-gray-600">2021 – 2023</span>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-bold text-xs text-gray-900">Bachelor of Computer Applications (BCA)</h3>
+                        <p class="text-xs text-gray-700">Microtek College, Varanasi, UP</p>
+                    </div>
+                    <span class="text-xs font-semibold text-gray-600">2018 – 2021</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="mb-4">
+            <h2 class="text-base font-bold text-gray-900 section-title">KEY PROJECTS</h2>
+            
+            <div class="mb-2.5">
+                <div class="flex justify-between items-start mb-0.5">
+                    <h3 class="font-bold text-xs text-gray-900">Enterprise ERP & HRMS Solution</h3>
+                    <span class="text-xs font-semibold text-gray-600">Jan 2024 – Present</span>
+                </div>
+                <p class="text-xs italic text-gray-600 mb-1">Megamind Technosoft | React.js, ASP.NET, Node.js, MongoDB, Chart.js</p>
+                <ul class="list-disc list-outside ml-4 space-y-0 text-xs text-gray-700 leading-tight">
+                    <li>Architected modules: Lead Master, Quotation Management, Licensing, Payroll, ESS, Training, Lifecycle Management</li>
+                    <li>Engineered report generation with customizable templates and automated salary processing</li>
+                    <li>Built interactive dashboards with real-time analytics and KPI tracking</li>
+                    <li>Achieved 45% efficiency increase and 35% improvement in time tracking through automation</li>
+                    <li>Refactored 20+ components with TypeScript, reducing duplication by 60%</li>
+                </ul>
+            </div>
+            
+            <div class="mb-2.5">
+                <div class="flex justify-between items-start mb-0.5">
+                    <h3 class="font-bold text-xs text-gray-900">Real-Time CCTV Streaming Platform</h3>
+                    <span class="text-xs font-semibold text-gray-600">Nov 2024 – Dec 2024</span>
+                </div>
+                <p class="text-xs italic text-gray-600 mb-1">Megamind Technosoft | React.js, Node.js, SQL, FFmpeg, RTSP</p>
+                <ul class="list-disc list-outside ml-4 space-y-0 text-xs text-gray-700 leading-tight">
+                    <li>Developed web app for live CCTV streaming via RTSP with multi-location monitoring</li>
+                    <li>Implemented optimization achieving 40% smoother playback with minimal buffering</li>
+                    <li>Leveraged SQL and FFmpeg for enhanced quality with adaptive bitrate streaming</li>
+                    <li>Designed UI with Chart.js for real-time analytics and monitoring</li>
+                    <li>Engineered auto-archival optimizing storage by 60%</li>
+                </ul>
+            </div>
+            
+            <div>
+                <div class="flex justify-between items-start mb-0.5">
+                    <h3 class="font-bold text-xs text-gray-900">Full-Stack E-Commerce Platform</h3>
+                    <span class="text-xs font-semibold text-gray-600">Feb 2023 – Jul 2023</span>
+                </div>
+                <p class="text-xs italic text-gray-600 mb-1">Academic Project | MERN Stack</p>
+                <ul class="list-disc list-outside ml-4 space-y-0 text-xs text-gray-700 leading-tight">
+                    <li>Built platform with catalog, cart, authentication, and secure payment integration</li>
+                    <li>Developed responsive UIs using React.js, Redux, and RESTful APIs with Node.js</li>
+                    <li>Integrated Axios, Ant Design, JWT with role-based access control</li>
+                    <li>Implemented Braintree gateway with PCI DSS compliance and order tracking</li>
+                    <li>Designed MongoDB schema with efficient indexing and optimized queries</li>
+                    <li>Optimized performance through code splitting, reducing load times by 30%</li>
+                </ul>
+            </div>
+        </div>
+
+       
+    </div>
+
+    <script>
+        function downloadPDF() {
+            const element = document.getElementById('resume-content');
+            const opt = {
+                margin: [0.3, 0.3, 0.3, 0.3],
+                filename: 'Harsh_Mani_Singh_Resume.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { 
+                    scale: 2,
+                    useCORS: true,
+                    letterRendering: true,
+                    backgroundColor: '#ffffff'
+                },
+                jsPDF: { 
+                    unit: 'in', 
+                    format: 'letter', 
+                    orientation: 'portrait',
+                    compress: true
+                },
+                pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
+            };
+            
+            html2pdf().set(opt).from(element).save();
+        }
+    </script>
+</body>
+</html>
